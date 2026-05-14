@@ -1,3 +1,5 @@
+> **Superseded by [infoblox_discovery](https://github.com/nicknacnic/infoblox_discovery)** — one library, one MCP, supports both UDDI and NIOS with autodetected fan-out. This repo is archived.
+
 # uddi_discovery
 
 MCP-driven discovery *simulator* for Infoblox Universal DDI (UDDI / Cloud
