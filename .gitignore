@@ -1,0 +1,22 @@
+# secrets / local config
+.env
+.env.local
+*.local
+
+# venv + caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# build
+build/
+dist/
